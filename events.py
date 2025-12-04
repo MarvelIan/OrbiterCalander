@@ -9,3 +9,4 @@ print(x.strftime("%A"))
 y = datetime.datetime(2020, 5, 17)
 print(y)
 print(y.strftime("%B %d, %Y"))
+
